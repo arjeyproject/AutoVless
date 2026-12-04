@@ -1,252 +1,242 @@
 {
-  "generated_at": "2026-12-03T07:21:48Z",
+  "generated_at": "2026-12-04T07:56:35Z",
   "source": "scan",
-  "count": 24,
-  "best_latency_ms": 23.2,
+  "count": 23,
+  "best_latency_ms": 7.7,
   "pool": {
-    "stable": 24,
-    "total": 24,
-    "avg_loss": 0.014
+    "stable": 23,
+    "total": 23,
+    "avg_loss": 0.029
   },
   "endpoints": [
     {
-      "endpoint": "188.114.97.1:1701",
-      "ip": "188.114.97.1",
-      "port": 1701,
-      "latency_ms": 23.2,
-      "jitter_ms": 15.9,
-      "loss": 0.0,
-      "score": 34.3,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.96.120:2408",
-      "ip": "188.114.96.120",
+      "endpoint": "162.159.195.173:2408",
+      "ip": "162.159.195.173",
       "port": 2408,
-      "latency_ms": 21.4,
-      "jitter_ms": 20.6,
+      "latency_ms": 7.7,
+      "jitter_ms": 0.5,
       "loss": 0.0,
-      "score": 35.8,
+      "score": 8.0,
       "stable": true
     },
     {
-      "endpoint": "188.114.97.101:500",
-      "ip": "188.114.97.101",
+      "endpoint": "162.159.192.9:1701",
+      "ip": "162.159.192.9",
+      "port": 1701,
+      "latency_ms": 8.0,
+      "jitter_ms": 0.1,
+      "loss": 0.0,
+      "score": 8.1,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.98.6:2408",
+      "ip": "188.114.98.6",
+      "port": 2408,
+      "latency_ms": 8.0,
+      "jitter_ms": 0.2,
+      "loss": 0.0,
+      "score": 8.2,
+      "stable": true
+    },
+    {
+      "endpoint": "162.159.195.88:500",
+      "ip": "162.159.195.88",
       "port": 500,
-      "latency_ms": 19.9,
-      "jitter_ms": 23.7,
+      "latency_ms": 8.1,
+      "jitter_ms": 0.2,
+      "loss": 0.0,
+      "score": 8.3,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.97.108:500",
+      "ip": "188.114.97.108",
+      "port": 500,
+      "latency_ms": 7.8,
+      "jitter_ms": 4.6,
+      "loss": 0.0,
+      "score": 11.0,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.96.110:1701",
+      "ip": "188.114.96.110",
+      "port": 1701,
+      "latency_ms": 8.7,
+      "jitter_ms": 6.0,
+      "loss": 0.0,
+      "score": 12.9,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.99.28:1701",
+      "ip": "188.114.99.28",
+      "port": 1701,
+      "latency_ms": 8.1,
+      "jitter_ms": 12.7,
+      "loss": 0.0,
+      "score": 17.0,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.99.92:500",
+      "ip": "188.114.99.92",
+      "port": 500,
+      "latency_ms": 7.9,
+      "jitter_ms": 22.1,
+      "loss": 0.0,
+      "score": 23.4,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.98.70:1701",
+      "ip": "188.114.98.70",
+      "port": 1701,
+      "latency_ms": 8.4,
+      "jitter_ms": 22.3,
+      "loss": 0.0,
+      "score": 24.0,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.97.136:1701",
+      "ip": "188.114.97.136",
+      "port": 1701,
+      "latency_ms": 20.4,
+      "jitter_ms": 5.2,
+      "loss": 0.0,
+      "score": 24.0,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.96.244:1701",
+      "ip": "188.114.96.244",
+      "port": 1701,
+      "latency_ms": 7.7,
+      "jitter_ms": 23.6,
+      "loss": 0.0,
+      "score": 24.2,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.98.146:2408",
+      "ip": "188.114.98.146",
+      "port": 2408,
+      "latency_ms": 21.3,
+      "jitter_ms": 5.5,
+      "loss": 0.0,
+      "score": 25.2,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.98.245:1701",
+      "ip": "188.114.98.245",
+      "port": 1701,
+      "latency_ms": 8.1,
+      "jitter_ms": 24.8,
+      "loss": 0.0,
+      "score": 25.5,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.96.93:1701",
+      "ip": "188.114.96.93",
+      "port": 1701,
+      "latency_ms": 21.6,
+      "jitter_ms": 5.5,
+      "loss": 0.0,
+      "score": 25.5,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.97.158:1701",
+      "ip": "188.114.97.158",
+      "port": 1701,
+      "latency_ms": 8.1,
+      "jitter_ms": 25.1,
+      "loss": 0.0,
+      "score": 25.6,
+      "stable": true
+    },
+    {
+      "endpoint": "162.159.195.172:2408",
+      "ip": "162.159.195.172",
+      "port": 2408,
+      "latency_ms": 21.8,
+      "jitter_ms": 5.4,
+      "loss": 0.0,
+      "score": 25.6,
+      "stable": true
+    },
+    {
+      "endpoint": "162.159.192.161:1701",
+      "ip": "162.159.192.161",
+      "port": 1701,
+      "latency_ms": 22.1,
+      "jitter_ms": 5.2,
+      "loss": 0.0,
+      "score": 25.7,
+      "stable": true
+    },
+    {
+      "endpoint": "162.159.192.190:2408",
+      "ip": "162.159.192.190",
+      "port": 2408,
+      "latency_ms": 22.5,
+      "jitter_ms": 20.0,
       "loss": 0.0,
       "score": 36.5,
       "stable": true
     },
     {
-      "endpoint": "188.114.98.180:2408",
-      "ip": "188.114.98.180",
+      "endpoint": "188.114.99.138:500",
+      "ip": "188.114.99.138",
+      "port": 500,
+      "latency_ms": 21.6,
+      "jitter_ms": 24.0,
+      "loss": 0.0,
+      "score": 38.4,
+      "stable": true
+    },
+    {
+      "endpoint": "162.159.195.183:2408",
+      "ip": "162.159.195.183",
       "port": 2408,
-      "latency_ms": 23.8,
-      "jitter_ms": 19.5,
+      "latency_ms": 24.2,
+      "jitter_ms": 20.5,
       "loss": 0.0,
-      "score": 37.4,
+      "score": 38.5,
       "stable": true
     },
     {
-      "endpoint": "162.159.195.31:500",
-      "ip": "162.159.195.31",
-      "port": 500,
-      "latency_ms": 29.3,
-      "jitter_ms": 18.9,
+      "endpoint": "162.159.192.65:2408",
+      "ip": "162.159.192.65",
+      "port": 2408,
+      "latency_ms": 73.6,
+      "jitter_ms": 18.6,
       "loss": 0.0,
-      "score": 42.5,
+      "score": 86.6,
       "stable": true
     },
     {
-      "endpoint": "188.114.97.22:500",
-      "ip": "188.114.97.22",
-      "port": 500,
-      "latency_ms": 29.1,
-      "jitter_ms": 23.2,
-      "loss": 0.0,
-      "score": 45.3,
-      "stable": true
-    },
-    {
-      "endpoint": "162.159.192.126:1701",
-      "ip": "162.159.192.126",
+      "endpoint": "162.159.193.147:1701",
+      "ip": "162.159.193.147",
       "port": 1701,
-      "latency_ms": 69.9,
-      "jitter_ms": 0.5,
-      "loss": 0.0,
-      "score": 70.2,
-      "stable": true
-    },
-    {
-      "endpoint": "162.159.192.108:2408",
-      "ip": "162.159.192.108",
-      "port": 2408,
-      "latency_ms": 69.4,
-      "jitter_ms": 1.3,
-      "loss": 0.0,
-      "score": 70.3,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.96.61:1701",
-      "ip": "188.114.96.61",
-      "port": 1701,
-      "latency_ms": 67.5,
-      "jitter_ms": 5.6,
-      "loss": 0.0,
-      "score": 71.4,
-      "stable": true
-    },
-    {
-      "endpoint": "162.159.192.84:1701",
-      "ip": "162.159.192.84",
-      "port": 1701,
-      "latency_ms": 69.2,
-      "jitter_ms": 4.0,
-      "loss": 0.0,
-      "score": 72.0,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.97.81:2408",
-      "ip": "188.114.97.81",
-      "port": 2408,
-      "latency_ms": 69.3,
-      "jitter_ms": 8.2,
-      "loss": 0.0,
-      "score": 75.0,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.96.235:2408",
-      "ip": "188.114.96.235",
-      "port": 2408,
-      "latency_ms": 64.2,
-      "jitter_ms": 16.2,
-      "loss": 0.0,
-      "score": 75.5,
-      "stable": true
-    },
-    {
-      "endpoint": "162.159.195.151:1701",
-      "ip": "162.159.195.151",
-      "port": 1701,
-      "latency_ms": 66.4,
-      "jitter_ms": 18.2,
-      "loss": 0.0,
-      "score": 79.1,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.98.245:500",
-      "ip": "188.114.98.245",
-      "port": 500,
-      "latency_ms": 64.6,
-      "jitter_ms": 22.4,
-      "loss": 0.0,
-      "score": 80.3,
-      "stable": true
-    },
-    {
-      "endpoint": "162.159.192.115:500",
-      "ip": "162.159.192.115",
-      "port": 500,
-      "latency_ms": 69.6,
-      "jitter_ms": 17.6,
-      "loss": 0.0,
-      "score": 81.9,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.98.168:2408",
-      "ip": "188.114.98.168",
-      "port": 2408,
-      "latency_ms": 73.9,
-      "jitter_ms": 11.5,
-      "loss": 0.0,
-      "score": 82.0,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.96.44:1701",
-      "ip": "188.114.96.44",
-      "port": 1701,
-      "latency_ms": 69.1,
-      "jitter_ms": 21.6,
-      "loss": 0.0,
-      "score": 84.2,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.98.136:2408",
-      "ip": "188.114.98.136",
-      "port": 2408,
-      "latency_ms": 72.9,
-      "jitter_ms": 16.2,
-      "loss": 0.0,
-      "score": 84.2,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.99.4:2408",
-      "ip": "188.114.99.4",
-      "port": 2408,
-      "latency_ms": 67.3,
-      "jitter_ms": 25.5,
-      "loss": 0.0,
-      "score": 85.2,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.98.121:500",
-      "ip": "188.114.98.121",
-      "port": 500,
-      "latency_ms": 74.6,
-      "jitter_ms": 18.5,
-      "loss": 0.0,
-      "score": 87.5,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.99.51:500",
-      "ip": "188.114.99.51",
-      "port": 500,
-      "latency_ms": 71.7,
-      "jitter_ms": 27.8,
-      "loss": 0.0,
-      "score": 91.2,
-      "stable": true
-    },
-    {
-      "endpoint": "162.159.192.48:500",
-      "ip": "162.159.192.48",
-      "port": 500,
-      "latency_ms": 72.9,
-      "jitter_ms": 27.2,
-      "loss": 0.0,
-      "score": 91.9,
-      "stable": true
-    },
-    {
-      "endpoint": "188.114.98.115:2408",
-      "ip": "188.114.98.115",
-      "port": 2408,
-      "latency_ms": 77.6,
-      "jitter_ms": 22.9,
-      "loss": 0.0,
-      "score": 93.6,
-      "stable": true
-    },
-    {
-      "endpoint": "162.159.195.155:1701",
-      "ip": "162.159.195.155",
-      "port": 1701,
-      "latency_ms": 22.3,
-      "jitter_ms": 2.4,
+      "latency_ms": 8.9,
+      "jitter_ms": 0.2,
       "loss": 0.333,
-      "score": 224.0,
+      "score": 209.0,
+      "stable": true
+    },
+    {
+      "endpoint": "188.114.98.48:1701",
+      "ip": "188.114.98.48",
+      "port": 1701,
+      "latency_ms": 16.9,
+      "jitter_ms": 8.4,
+      "loss": 0.333,
+      "score": 222.8,
       "stable": true
     }
   ]
