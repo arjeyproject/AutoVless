@@ -1,849 +1,842 @@
 {
-  "generated_at": 1798613602,
-  "count": 119,
-  "verified_this_run": 190,
+  "generated_at": 1798650629,
+  "count": 118,
+  "verified_this_run": 195,
   "ports": {
     "80": [
       {
-        "ip": "172.66.212.17",
+        "ip": "172.64.151.8",
         "port": 80,
-        "latency": 15.2,
-        "jitter": 0.7,
-        "colo": "MSP"
+        "latency": 7.0,
+        "jitter": 1.1,
+        "colo": "IAD"
       },
       {
-        "ip": "104.21.102.102",
+        "ip": "104.24.69.115",
         "port": 80,
-        "latency": 16.1,
-        "jitter": 1.0,
-        "colo": "MSP"
+        "latency": 6.9,
+        "jitter": 1.8,
+        "colo": "IAD"
       },
       {
-        "ip": "104.25.146.162",
+        "ip": "104.18.181.143",
         "port": 80,
-        "latency": 15.7,
-        "jitter": 2.0,
-        "colo": "MSP"
+        "latency": 7.6,
+        "jitter": 1.7,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.137.6",
+        "ip": "162.159.46.99",
         "port": 80,
-        "latency": 16.5,
-        "jitter": 2.0,
-        "colo": "MSP"
+        "latency": 6.3,
+        "jitter": 3.1,
+        "colo": "IAD"
       },
       {
-        "ip": "104.25.218.222",
+        "ip": "104.18.181.209",
         "port": 80,
-        "latency": 15.6,
-        "jitter": 2.6,
-        "colo": "MSP"
+        "latency": 9.2,
+        "jitter": 2.4,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.123.254",
+        "ip": "104.17.79.33",
         "port": 80,
-        "latency": 20.5,
-        "jitter": 3.3,
-        "colo": "MSP"
+        "latency": 6.9,
+        "jitter": 3.5,
+        "colo": "IAD"
       },
       {
-        "ip": "104.24.192.110",
+        "ip": "104.24.141.43",
         "port": 80,
-        "latency": 18.7,
-        "jitter": 4.1,
-        "colo": "MSP"
+        "latency": 10.7,
+        "jitter": 2.1,
+        "colo": "IAD"
       },
       {
-        "ip": "172.67.220.34",
+        "ip": "104.18.134.124",
         "port": 80,
-        "latency": 16.9,
-        "jitter": 5.0,
-        "colo": "MSP"
+        "latency": 10.2,
+        "jitter": 3.1,
+        "colo": "IAD"
       },
       {
-        "ip": "104.17.72.182",
+        "ip": "104.24.64.33",
         "port": 80,
-        "latency": 18.6,
-        "jitter": 4.4,
-        "colo": "MSP"
+        "latency": 10.9,
+        "jitter": 2.9,
+        "colo": "IAD"
       },
       {
-        "ip": "104.25.183.25",
+        "ip": "104.16.111.213",
         "port": 80,
-        "latency": 16.8,
-        "jitter": 5.7,
-        "colo": "MSP"
+        "latency": 9.1,
+        "jitter": 3.8,
+        "colo": "IAD"
       },
       {
-        "ip": "104.17.126.47",
+        "ip": "104.17.117.17",
         "port": 80,
-        "latency": 18.5,
-        "jitter": 6.0,
-        "colo": "MSP"
+        "latency": 9.1,
+        "jitter": 3.8,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.206.239",
+        "ip": "104.17.72.147",
         "port": 80,
-        "latency": 21.1,
-        "jitter": 7.9,
-        "colo": "MSP"
+        "latency": 9.8,
+        "jitter": 3.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.26.13.79",
+        "ip": "104.19.201.102",
         "port": 80,
-        "latency": 15.5,
-        "jitter": 10.5,
-        "colo": "MSP"
+        "latency": 10.1,
+        "jitter": 3.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.17.45.86",
+        "ip": "104.17.131.161",
         "port": 80,
-        "latency": 23.4,
-        "jitter": 8.1,
-        "colo": "MSP"
+        "latency": 9.3,
+        "jitter": 4.0,
+        "colo": "IAD"
       },
       {
-        "ip": "104.19.152.92",
+        "ip": "198.41.192.216",
         "port": 80,
-        "latency": 18.6,
-        "jitter": 10.6,
-        "colo": "MSP"
+        "latency": 11.8,
+        "jitter": 3.6,
+        "colo": "IAD"
       },
       {
-        "ip": "172.64.85.98",
+        "ip": "104.27.25.76",
         "port": 80,
-        "latency": 17.8,
-        "jitter": 11.7,
-        "colo": "MSP"
+        "latency": 11.4,
+        "jitter": 3.9,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.22.206",
+        "ip": "104.16.224.151",
         "port": 80,
-        "latency": 18.8,
-        "jitter": 12.1,
-        "colo": "MSP"
+        "latency": 9.7,
+        "jitter": 4.8,
+        "colo": "IAD"
       },
       {
-        "ip": "104.19.166.185",
+        "ip": "172.66.167.132",
         "port": 80,
-        "latency": 16.7,
-        "jitter": 13.3,
-        "colo": "MSP"
+        "latency": 11.8,
+        "jitter": 4.0,
+        "colo": "IAD"
       },
       {
-        "ip": "162.159.36.73",
+        "ip": "172.66.162.241",
         "port": 80,
-        "latency": 20.9,
-        "jitter": 11.9,
-        "colo": "MSP"
+        "latency": 9.4,
+        "jitter": 5.3,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.46.42",
+        "ip": "104.19.103.30",
         "port": 80,
-        "latency": 20.7,
-        "jitter": 12.0,
-        "colo": "MSP"
+        "latency": 12.8,
+        "jitter": 4.0,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.117.6",
+        "ip": "104.16.18.91",
         "port": 80,
-        "latency": 24.9,
-        "jitter": 10.7,
-        "colo": "MSP"
+        "latency": 11.2,
+        "jitter": 4.9,
+        "colo": "IAD"
       },
       {
-        "ip": "172.66.210.23",
+        "ip": "104.16.199.167",
         "port": 80,
-        "latency": 18.9,
-        "jitter": 13.5,
-        "colo": "MSP"
+        "latency": 9.6,
+        "jitter": 6.1,
+        "colo": "IAD"
       },
       {
-        "ip": "108.162.198.247",
+        "ip": "172.65.249.189",
         "port": 80,
-        "latency": 25.1,
-        "jitter": 11.0,
-        "colo": "MSP"
+        "latency": 13.6,
+        "jitter": 4.5,
+        "colo": "CF"
       }
     ],
     "443": [
       {
-        "ip": "104.21.73.78",
+        "ip": "104.17.102.150",
         "port": 443,
-        "latency": 38.0,
-        "jitter": 12.2,
-        "colo": "MSP"
+        "latency": 27.8,
+        "jitter": 7.3,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.32.89",
+        "ip": "104.18.71.119",
         "port": 443,
-        "latency": 45.1,
-        "jitter": 10.4,
-        "colo": "MSP"
+        "latency": 33.9,
+        "jitter": 9.2,
+        "colo": "IAD"
       },
       {
-        "ip": "104.24.219.65",
+        "ip": "104.16.23.186",
         "port": 443,
-        "latency": 35.9,
-        "jitter": 17.9,
-        "colo": "MSP"
+        "latency": 36.5,
+        "jitter": 16.2,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.23.132",
+        "ip": "104.16.142.242",
         "port": 443,
-        "latency": 80.6,
-        "jitter": 4.1,
-        "colo": "MSP"
+        "latency": 30.9,
+        "jitter": 18.5,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.109.6",
+        "ip": "104.18.8.114",
         "port": 443,
-        "latency": 47.6,
-        "jitter": 18.3,
-        "colo": "MSP"
+        "latency": 31.0,
+        "jitter": 25.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.19.133.117",
+        "ip": "104.18.71.91",
         "port": 443,
-        "latency": 44.4,
-        "jitter": 22.7,
-        "colo": "MSP"
+        "latency": 32.3,
+        "jitter": 25.9,
+        "colo": "IAD"
       },
       {
-        "ip": "104.24.148.183",
+        "ip": "104.25.183.96",
         "port": 443,
-        "latency": 104.9,
-        "jitter": 18.0,
-        "colo": "MSP"
+        "latency": 40.1,
+        "jitter": 24.5,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.82.207",
+        "ip": "104.19.152.30",
         "port": 443,
-        "latency": 40.6,
-        "jitter": 44.4,
-        "colo": "MSP"
+        "latency": 46.6,
+        "jitter": 33.3,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.150.30",
+        "ip": "104.25.146.184",
         "port": 443,
-        "latency": 80.0,
-        "jitter": 30.0,
-        "colo": "MSP"
+        "latency": 103.2,
+        "jitter": 15.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.82.6",
+        "ip": "104.16.22.191",
         "port": 443,
-        "latency": 83.6,
-        "jitter": 30.4,
-        "colo": "MSP"
+        "latency": 100.9,
+        "jitter": 18.7,
+        "colo": "IAD"
       },
       {
-        "ip": "104.25.146.91",
+        "ip": "104.26.3.168",
         "port": 443,
-        "latency": 113.7,
-        "jitter": 18.6,
-        "colo": "MSP"
+        "latency": 124.7,
+        "jitter": 20.0,
+        "colo": "IAD"
       },
       {
-        "ip": "104.17.14.128",
+        "ip": "190.93.247.224",
         "port": 443,
-        "latency": 91.8,
-        "jitter": 28.1,
-        "colo": "MSP"
+        "latency": 23.4,
+        "jitter": 61.4,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.183.82",
+        "ip": "104.19.133.140",
         "port": 443,
-        "latency": 111.1,
-        "jitter": 21.6,
-        "colo": "MSP"
+        "latency": 41.6,
+        "jitter": 55.4,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.230.224",
+        "ip": "104.17.162.26",
         "port": 443,
-        "latency": 86.1,
-        "jitter": 35.0,
-        "colo": "MSP"
+        "latency": 109.5,
+        "jitter": 35.3,
+        "colo": "IAD"
       },
       {
-        "ip": "104.17.162.144",
+        "ip": "104.27.32.134",
         "port": 443,
-        "latency": 117.8,
-        "jitter": 24.9,
-        "colo": "MSP"
+        "latency": 73.9,
+        "jitter": 50.6,
+        "colo": "EWR"
       },
       {
-        "ip": "104.17.14.9",
+        "ip": "104.16.150.220",
         "port": 443,
-        "latency": 79.2,
-        "jitter": 42.4,
-        "colo": "MSP"
+        "latency": 122.7,
+        "jitter": 31.4,
+        "colo": "IAD"
       },
       {
-        "ip": "104.26.8.200",
+        "ip": "104.19.133.250",
         "port": 443,
-        "latency": 94.9,
-        "jitter": 36.2,
-        "colo": "MSP"
+        "latency": 136.8,
+        "jitter": 27.5,
+        "colo": "IAD"
       },
       {
-        "ip": "104.19.31.76",
+        "ip": "104.16.97.68",
         "port": 443,
-        "latency": 44.9,
-        "jitter": 60.3,
-        "colo": "MSP"
+        "latency": 77.4,
+        "jitter": 55.0,
+        "colo": "IAD"
       },
       {
-        "ip": "104.25.183.251",
+        "ip": "104.26.8.119",
         "port": 443,
-        "latency": 95.7,
-        "jitter": 44.7,
-        "colo": "MSP"
+        "latency": 85.2,
+        "jitter": 52.7,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.183.119",
+        "ip": "104.16.22.209",
         "port": 443,
-        "latency": 78.3,
-        "jitter": 54.8,
-        "colo": "MSP"
+        "latency": 110.0,
+        "jitter": 45.4,
+        "colo": "IAD"
       },
       {
-        "ip": "104.19.184.218",
+        "ip": "104.18.230.132",
         "port": 443,
-        "latency": 46.8,
-        "jitter": 69.0,
-        "colo": "MSP"
+        "latency": 125.8,
+        "jitter": 47.4,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.123.251",
+        "ip": "104.25.183.44",
         "port": 443,
-        "latency": 104.7,
-        "jitter": 46.8,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.19.66.232",
-        "port": 443,
-        "latency": 101.0,
-        "jitter": 48.3,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.21.71.38",
-        "port": 443,
-        "latency": 51.3,
-        "jitter": 68.9,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.27.201.141",
-        "port": 443,
-        "latency": 46.1,
-        "jitter": 71.3,
-        "colo": "MSP"
+        "latency": 146.5,
+        "jitter": 40.1,
+        "colo": "IAD"
       }
     ],
     "2053": [
       {
-        "ip": "172.64.92.252",
+        "ip": "104.18.204.211",
         "port": 2053,
-        "latency": 34.9,
-        "jitter": 4.7,
-        "colo": "MSP"
+        "latency": 26.1,
+        "jitter": 21.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.20.31.231",
+        "ip": "104.16.56.150",
         "port": 2053,
-        "latency": 36.3,
-        "jitter": 16.2,
-        "colo": "MSP"
+        "latency": 30.5,
+        "jitter": 23.3,
+        "colo": "IAD"
       },
       {
-        "ip": "104.21.193.102",
+        "ip": "104.19.128.47",
         "port": 2053,
-        "latency": 35.9,
-        "jitter": 21.9,
-        "colo": "MSP"
+        "latency": 30.3,
+        "jitter": 24.7,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.255.224",
+        "ip": "104.19.112.252",
         "port": 2053,
-        "latency": 92.9,
-        "jitter": 7.1,
-        "colo": "MSP"
+        "latency": 32.9,
+        "jitter": 27.5,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.107.154",
+        "ip": "104.24.214.213",
         "port": 2053,
-        "latency": 42.7,
-        "jitter": 27.8,
-        "colo": "MSP"
+        "latency": 49.3,
+        "jitter": 29.5,
+        "colo": "EWR"
       },
       {
-        "ip": "104.16.29.86",
+        "ip": "172.66.212.125",
         "port": 2053,
-        "latency": 36.3,
-        "jitter": 31.8,
-        "colo": "MSP"
+        "latency": 35.7,
+        "jitter": 36.1,
+        "colo": "IAD"
       },
       {
-        "ip": "104.24.165.225",
+        "ip": "104.24.28.163",
         "port": 2053,
-        "latency": 103.8,
-        "jitter": 7.5,
-        "colo": "MSP"
+        "latency": 104.3,
+        "jitter": 13.8,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.173.132",
+        "ip": "172.67.72.220",
         "port": 2053,
-        "latency": 40.2,
-        "jitter": 33.9,
-        "colo": "MSP"
+        "latency": 124.9,
+        "jitter": 18.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.21.105.218",
+        "ip": "172.67.147.145",
         "port": 2053,
-        "latency": 39.6,
-        "jitter": 38.8,
-        "colo": "MSP"
+        "latency": 73.0,
+        "jitter": 41.9,
+        "colo": "EWR"
       },
       {
-        "ip": "104.24.153.251",
+        "ip": "104.17.192.107",
         "port": 2053,
-        "latency": 107.7,
-        "jitter": 12.4,
-        "colo": "MSP"
+        "latency": 116.1,
+        "jitter": 28.3,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.81.97",
+        "ip": "104.19.137.43",
         "port": 2053,
-        "latency": 105.2,
-        "jitter": 14.4,
-        "colo": "MSP"
+        "latency": 100.9,
+        "jitter": 35.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.17.229.81",
+        "ip": "104.19.71.59",
         "port": 2053,
-        "latency": 101.1,
-        "jitter": 17.6,
-        "colo": "MSP"
+        "latency": 43.7,
+        "jitter": 61.5,
+        "colo": "IAD"
       },
       {
-        "ip": "104.20.26.22",
+        "ip": "104.17.87.202",
         "port": 2053,
-        "latency": 93.5,
-        "jitter": 22.1,
-        "colo": "MSP"
+        "latency": 47.0,
+        "jitter": 60.3,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.173.171",
+        "ip": "104.24.87.185",
         "port": 2053,
-        "latency": 89.2,
-        "jitter": 25.8,
-        "colo": "MSP"
+        "latency": 144.1,
+        "jitter": 22.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.94.198",
+        "ip": "104.19.116.210",
         "port": 2053,
-        "latency": 101.5,
-        "jitter": 21.0,
-        "colo": "MSP"
+        "latency": 141.3,
+        "jitter": 24.4,
+        "colo": "IAD"
       },
       {
-        "ip": "104.21.65.201",
+        "ip": "104.27.35.78",
         "port": 2053,
-        "latency": 40.2,
-        "jitter": 47.8,
-        "colo": "MSP"
+        "latency": 107.4,
+        "jitter": 38.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.184.240",
+        "ip": "172.67.180.1",
         "port": 2053,
-        "latency": 91.2,
-        "jitter": 33.5,
-        "colo": "MSP"
+        "latency": 109.8,
+        "jitter": 39.5,
+        "colo": "EWR"
       },
       {
-        "ip": "172.67.97.65",
+        "ip": "104.19.128.131",
         "port": 2053,
-        "latency": 105.2,
-        "jitter": 30.9,
-        "colo": "MSP"
+        "latency": 122.0,
+        "jitter": 35.7,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.167.59",
+        "ip": "162.159.35.151",
         "port": 2053,
-        "latency": 94.6,
+        "latency": 142.0,
+        "jitter": 29.1,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.19.116.228",
+        "port": 2053,
+        "latency": 128.6,
+        "jitter": 34.9,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.20.23.120",
+        "port": 2053,
+        "latency": 122.4,
         "jitter": 40.7,
-        "colo": "MSP"
+        "colo": "IAD"
       },
       {
-        "ip": "104.24.77.51",
+        "ip": "104.19.166.50",
         "port": 2053,
-        "latency": 102.2,
-        "jitter": 38.5,
-        "colo": "MSP"
+        "latency": 148.5,
+        "jitter": 31.8,
+        "colo": "IAD"
       },
       {
-        "ip": "104.24.73.90",
+        "ip": "104.24.77.200",
         "port": 2053,
-        "latency": 113.4,
-        "jitter": 39.1,
-        "colo": "MSP"
+        "latency": 130.1,
+        "jitter": 42.4,
+        "colo": "EWR"
       },
       {
-        "ip": "104.19.176.38",
+        "ip": "104.18.89.76",
         "port": 2053,
-        "latency": 104.9,
-        "jitter": 46.7,
-        "colo": "MSP"
+        "latency": 131.7,
+        "jitter": 42.8,
+        "colo": "IAD"
       },
       {
-        "ip": "104.25.65.85",
+        "ip": "104.24.28.120",
         "port": 2053,
-        "latency": 110.3,
-        "jitter": 47.9,
-        "colo": "MSP"
-      },
-      {
-        "ip": "172.67.96.222",
-        "port": 2053,
-        "latency": 129.3,
-        "jitter": 41.3,
-        "colo": "MSP"
+        "latency": 103.0,
+        "jitter": 57.0,
+        "colo": "EWR"
       }
     ],
     "8080": [
       {
+        "ip": "104.17.162.144",
+        "port": 8080,
+        "latency": 8.8,
+        "jitter": 0.1,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.16.123.251",
+        "port": 8080,
+        "latency": 9.0,
+        "jitter": 0.7,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.27.88.191",
+        "port": 8080,
+        "latency": 7.9,
+        "jitter": 1.2,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.24.4.99",
+        "port": 8080,
+        "latency": 9.2,
+        "jitter": 0.8,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.26.5.190",
+        "port": 8080,
+        "latency": 7.9,
+        "jitter": 1.5,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.17.88.80",
+        "port": 8080,
+        "latency": 7.9,
+        "jitter": 1.6,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.18.2.79",
+        "port": 8080,
+        "latency": 8.8,
+        "jitter": 1.4,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.16.205.10",
+        "port": 8080,
+        "latency": 8.9,
+        "jitter": 1.4,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.18.184.240",
+        "port": 8080,
+        "latency": 7.9,
+        "jitter": 2.0,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.17.126.47",
+        "port": 8080,
+        "latency": 8.3,
+        "jitter": 1.9,
+        "colo": "IAD"
+      },
+      {
+        "ip": "162.159.36.73",
+        "port": 8080,
+        "latency": 11.3,
+        "jitter": 0.7,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.25.9.207",
+        "port": 8080,
+        "latency": 7.1,
+        "jitter": 2.5,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.25.127.248",
+        "port": 8080,
+        "latency": 8.0,
+        "jitter": 2.3,
+        "colo": "IAD"
+      },
+      {
+        "ip": "162.159.19.95",
+        "port": 8080,
+        "latency": 9.3,
+        "jitter": 1.8,
+        "colo": "IAD"
+      },
+      {
+        "ip": "198.41.194.45",
+        "port": 8080,
+        "latency": 7.3,
+        "jitter": 2.8,
+        "colo": "IAD"
+      },
+      {
         "ip": "104.26.5.135",
         "port": 8080,
-        "latency": 15.9,
-        "jitter": 1.2,
-        "colo": "MSP"
+        "latency": 6.8,
+        "jitter": 3.1,
+        "colo": "IAD"
       },
       {
-        "ip": "104.16.130.222",
+        "ip": "104.25.123.101",
         "port": 8080,
-        "latency": 15.5,
-        "jitter": 1.4,
-        "colo": "MSP"
+        "latency": 9.3,
+        "jitter": 2.1,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.193.70",
+        "ip": "104.19.249.123",
         "port": 8080,
-        "latency": 16.8,
-        "jitter": 1.0,
-        "colo": "MSP"
+        "latency": 9.7,
+        "jitter": 2.4,
+        "colo": "IAD"
       },
       {
-        "ip": "172.66.148.75",
+        "ip": "104.18.205.114",
         "port": 8080,
-        "latency": 16.4,
-        "jitter": 1.8,
-        "colo": "MSP"
-      },
-      {
-        "ip": "198.41.194.194",
-        "port": 8080,
-        "latency": 16.9,
-        "jitter": 1.6,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.17.95.91",
-        "port": 8080,
-        "latency": 16.8,
-        "jitter": 1.8,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.19.166.185",
-        "port": 8080,
-        "latency": 16.0,
-        "jitter": 2.6,
-        "colo": "MSP"
-      },
-      {
-        "ip": "172.67.181.113",
-        "port": 8080,
-        "latency": 18.7,
-        "jitter": 1.6,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.24.57.191",
-        "port": 8080,
-        "latency": 16.3,
-        "jitter": 2.6,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.18.230.238",
-        "port": 8080,
-        "latency": 16.2,
-        "jitter": 2.8,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.27.13.105",
-        "port": 8080,
-        "latency": 17.8,
+        "latency": 10.2,
         "jitter": 2.2,
-        "colo": "MSP"
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.92.115",
+        "ip": "104.17.72.182",
         "port": 8080,
-        "latency": 17.7,
+        "latency": 7.5,
+        "jitter": 3.4,
+        "colo": "IAD"
+      },
+      {
+        "ip": "172.66.152.78",
+        "port": 8080,
+        "latency": 9.0,
         "jitter": 3.3,
-        "colo": "MSP"
+        "colo": "IAD"
       },
       {
-        "ip": "104.19.206.24",
+        "ip": "104.18.186.37",
         "port": 8080,
-        "latency": 15.7,
-        "jitter": 4.6,
-        "colo": "MSP"
+        "latency": 8.2,
+        "jitter": 4.0,
+        "colo": "IAD"
       },
       {
-        "ip": "104.17.184.30",
+        "ip": "104.27.207.144",
         "port": 8080,
-        "latency": 16.7,
-        "jitter": 4.3,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.21.81.71",
-        "port": 8080,
-        "latency": 18.1,
-        "jitter": 4.1,
-        "colo": "MSP"
-      },
-      {
-        "ip": "172.66.210.243",
-        "port": 8080,
-        "latency": 16.3,
-        "jitter": 5.0,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.25.194.53",
-        "port": 8080,
-        "latency": 20.8,
+        "latency": 10.3,
         "jitter": 3.5,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.19.9.10",
-        "port": 8080,
-        "latency": 19.3,
-        "jitter": 4.2,
-        "colo": "MSP"
-      },
-      {
-        "ip": "172.64.38.79",
-        "port": 8080,
-        "latency": 15.9,
-        "jitter": 7.2,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.19.52.48",
-        "port": 8080,
-        "latency": 15.9,
-        "jitter": 7.4,
-        "colo": "MSP"
-      },
-      {
-        "ip": "172.67.244.87",
-        "port": 8080,
-        "latency": 16.5,
-        "jitter": 7.5,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.21.5.124",
-        "port": 8080,
-        "latency": 21.2,
-        "jitter": 5.9,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.24.68.132",
-        "port": 8080,
-        "latency": 22.1,
-        "jitter": 5.8,
-        "colo": "MSP"
+        "colo": "IAD"
       }
     ],
     "8443": [
       {
-        "ip": "104.25.59.167",
+        "ip": "104.19.252.243",
         "port": 8443,
-        "latency": 30.1,
-        "jitter": 7.5,
-        "colo": "MSP"
+        "latency": 24.6,
+        "jitter": 11.4,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.29.93",
+        "ip": "104.25.86.160",
         "port": 8443,
-        "latency": 32.2,
-        "jitter": 10.2,
-        "colo": "MSP"
+        "latency": 32.9,
+        "jitter": 18.3,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.147.163",
+        "ip": "104.16.123.251",
         "port": 8443,
-        "latency": 32.0,
-        "jitter": 14.4,
-        "colo": "MSP"
+        "latency": 26.4,
+        "jitter": 34.2,
+        "colo": "IAD"
       },
       {
-        "ip": "104.25.163.204",
+        "ip": "162.159.1.96",
         "port": 8443,
-        "latency": 28.7,
-        "jitter": 16.3,
-        "colo": "MSP"
+        "latency": 36.1,
+        "jitter": 30.9,
+        "colo": "IAD"
       },
       {
-        "ip": "104.27.29.13",
+        "ip": "104.18.137.6",
         "port": 8443,
-        "latency": 38.4,
-        "jitter": 19.4,
-        "colo": "MSP"
+        "latency": 30.6,
+        "jitter": 34.2,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.170.41",
+        "ip": "104.27.117.6",
         "port": 8443,
-        "latency": 74.4,
-        "jitter": 11.2,
-        "colo": "MSP"
+        "latency": 32.9,
+        "jitter": 37.4,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.216.61",
+        "ip": "104.16.139.241",
         "port": 8443,
-        "latency": 84.0,
-        "jitter": 8.7,
-        "colo": "MSP"
+        "latency": 87.0,
+        "jitter": 24.5,
+        "colo": "IAD"
       },
       {
-        "ip": "104.19.252.168",
+        "ip": "172.66.212.17",
         "port": 8443,
-        "latency": 71.3,
-        "jitter": 21.6,
-        "colo": "MSP"
+        "latency": 118.2,
+        "jitter": 14.9,
+        "colo": "IAD"
       },
       {
-        "ip": "104.20.40.46",
+        "ip": "104.16.104.83",
         "port": 8443,
-        "latency": 95.2,
-        "jitter": 12.2,
-        "colo": "MSP"
+        "latency": 34.3,
+        "jitter": 51.3,
+        "colo": "IAD"
       },
       {
-        "ip": "104.20.40.128",
+        "ip": "104.18.147.47",
         "port": 8443,
-        "latency": 70.3,
-        "jitter": 24.4,
-        "colo": "MSP"
+        "latency": 138.9,
+        "jitter": 10.8,
+        "colo": "IAD"
       },
       {
-        "ip": "104.21.117.139",
+        "ip": "172.64.48.185",
         "port": 8443,
-        "latency": 87.8,
+        "latency": 137.8,
+        "jitter": 15.1,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.27.69.219",
+        "port": 8443,
+        "latency": 123.7,
         "jitter": 23.2,
-        "colo": "MSP"
+        "colo": "IAD"
       },
       {
-        "ip": "104.21.104.84",
+        "ip": "104.27.26.68",
         "port": 8443,
-        "latency": 88.1,
-        "jitter": 23.4,
-        "colo": "MSP"
+        "latency": 123.9,
+        "jitter": 25.0,
+        "colo": "IAD"
       },
       {
-        "ip": "104.19.61.13",
+        "ip": "104.17.248.64",
         "port": 8443,
-        "latency": 110.9,
-        "jitter": 16.0,
-        "colo": "MSP"
+        "latency": 104.0,
+        "jitter": 36.8,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.43.204",
+        "ip": "172.66.194.53",
+        "port": 8443,
+        "latency": 128.9,
+        "jitter": 27.7,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.16.209.191",
+        "port": 8443,
+        "latency": 114.1,
+        "jitter": 34.0,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.24.128.233",
+        "port": 8443,
+        "latency": 123.3,
+        "jitter": 31.8,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.25.182.183",
+        "port": 8443,
+        "latency": 86.8,
+        "jitter": 47.5,
+        "colo": "EWR"
+      },
+      {
+        "ip": "104.16.240.27",
+        "port": 8443,
+        "latency": 135.3,
+        "jitter": 28.6,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.16.21.114",
+        "port": 8443,
+        "latency": 77.6,
+        "jitter": 52.6,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.25.175.157",
+        "port": 8443,
+        "latency": 81.4,
+        "jitter": 52.2,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.16.146.34",
+        "port": 8443,
+        "latency": 117.2,
+        "jitter": 38.1,
+        "colo": "IAD"
+      },
+      {
+        "ip": "104.26.13.79",
         "port": 8443,
         "latency": 101.9,
-        "jitter": 19.7,
-        "colo": "MSP"
+        "jitter": 51.6,
+        "colo": "IAD"
       },
       {
-        "ip": "104.24.192.110",
+        "ip": "104.19.145.123",
         "port": 8443,
-        "latency": 73.8,
-        "jitter": 33.0,
-        "colo": "MSP"
+        "latency": 101.0,
+        "jitter": 53.2,
+        "colo": "IAD"
       },
       {
-        "ip": "104.18.230.238",
+        "ip": "104.18.16.68",
         "port": 8443,
-        "latency": 92.4,
-        "jitter": 25.6,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.16.209.63",
-        "port": 8443,
-        "latency": 82.8,
-        "jitter": 32.5,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.19.3.21",
-        "port": 8443,
-        "latency": 90.3,
-        "jitter": 32.5,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.25.58.222",
-        "port": 8443,
-        "latency": 35.0,
-        "jitter": 54.7,
-        "colo": "MSP"
-      },
-      {
-        "ip": "172.66.130.175",
-        "port": 8443,
-        "latency": 83.0,
-        "jitter": 39.7,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.16.137.31",
-        "port": 8443,
-        "latency": 85.3,
-        "jitter": 40.2,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.25.180.133",
-        "port": 8443,
-        "latency": 109.3,
-        "jitter": 31.2,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.24.249.163",
-        "port": 8443,
-        "latency": 96.9,
-        "jitter": 42.8,
-        "colo": "MSP"
-      },
-      {
-        "ip": "104.24.94.98",
-        "port": 8443,
-        "latency": 32.8,
-        "jitter": 69.8,
-        "colo": "MSP"
+        "latency": 144.7,
+        "jitter": 35.9,
+        "colo": "IAD"
       }
     ]
   }
